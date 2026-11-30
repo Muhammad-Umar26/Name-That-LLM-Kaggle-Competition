@@ -1,0 +1,7 @@
+id,source,app,full_pipeline,full_top3,fast_stage,full_pipeline_correct,full_pipeline_family_correct,fast_stage_correct,fast_stage_family_correct
+demo_00,claude-sonnet-5,claude.ai (Sonnet 5),claude-sonnet-5,"claude-sonnet-5 (94%), glm-5.3 (5%), claude-opus-4-8 (1%)",claude-sonnet-5,True,True,True,True
+demo_01,glm-5.3-flash,chat.z.ai (GLM-5.3-Flash),glm-5.3-flash,"glm-5.3-flash (97%), claude-fable-5 (1%), glm-5.3 (1%)",qwen3.8-max,True,True,False,False
+demo_02,kimi-k3,kimi.com (Kimi K3),qwen3.8-max,"qwen3.8-max (97%), kimi-k3 (1%), gpt-5.5 (1%)",gpt-5.5,False,False,False,False
+demo_03,qwen3.8-max,chat.qwen.ai (Qwen3.8-Max),claude-opus-4-6,"claude-opus-4-6 (92%), claude-opus-4-8 (6%), claude-sonnet-5 (1%)",claude-opus-4-6,False,False,False,False
+demo_04,gemini-unseen,"Gemini app (Gemini 4, not one of the 18)",qwen3.8-max,"qwen3.8-max (93%), kimi-k3 (3%), claude-sonnet-5 (1%)",qwen3.8-max,False,False,False,False
+demo_05,gpt-unseen,ChatGPT (model not shown),gpt-5.6-luna,"gpt-5.6-luna (43%), gpt-6-astra (19%), claude-opus-4-8 (13%)",gpt-5.6-luna,False,True,False,True

@@ -1,0 +1,6 @@
+submission,c1_rules,c2_specialists,c3_fitted_weights,glm_deadline_h,public_lb
+control (unmodified public pipeline),no,no,no,8.85,0.725
+D,yes,no,no,8.85,0.724
+C,yes,no,no,8.75,0.723
+A,yes,yes,no,8.75,0.719
+B,yes,yes,yes,8.75,0.719

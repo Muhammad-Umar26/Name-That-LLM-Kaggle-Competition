@@ -1,0 +1,136 @@
+{
+ "sklearn": "1.6.1",
+ "train_rows": 2699,
+ "pool_rows_raw": 238750,
+ "pool_rows_clean": 238750,
+ "C1": {
+  "n_rules": 11,
+  "rediscovered": {
+   "spaced_em": {
+    "hand": 14,
+    "mined_overlap": 10,
+    "hand_violations_in_train": 0
+   },
+   "curly_any": {
+    "hand": 7,
+    "mined_overlap": 6,
+    "hand_violations_in_train": 0
+   },
+   "em_dash": {
+    "hand": 4,
+    "mined_overlap": 3,
+    "hand_violations_in_train": 1
+   }
+  },
+  "eval": {
+   "proxy_bacc": 0.3130201342281879,
+   "hand": {
+    "bacc": 0.3245016157096694,
+    "changed": 95,
+    "fixed": 31,
+    "broken": 0
+   },
+   "mined": {
+    "bacc": 0.32153865274670645,
+    "changed": 79,
+    "fixed": 23,
+    "broken": 0
+   },
+   "union": {
+    "bacc": 0.3256127268207805,
+    "changed": 101,
+    "fixed": 34,
+    "broken": 0
+   }
+  }
+ },
+ "C2": {
+  "families": {
+   "claude": {
+    "n_pool": 40000,
+    "n_train": 749,
+    "chance": 0.2,
+    "within_family_bacc": {
+     "style": 0.40164653243847875,
+     "spec": 0.6539060402684564,
+     "product": 0.6739597315436242,
+     "product_half": 0.6766353467561521
+    },
+    "mode": "product_half"
+   },
+   "gpt": {
+    "n_pool": 40000,
+    "n_train": 750,
+    "chance": 0.2,
+    "within_family_bacc": {
+     "style": 0.38666666666666666,
+     "spec": 0.58,
+     "product": 0.5920000000000001,
+     "product_half": 0.592
+    },
+    "mode": "product"
+   },
+   "gemini": {
+    "n_pool": 27541,
+    "n_train": 600,
+    "chance": 0.25,
+    "within_family_bacc": {
+     "style": 0.43500000000000005,
+     "spec": 0.5966666666666667,
+     "product": 0.6116666666666667,
+     "product_half": 0.61
+    },
+    "mode": "product"
+   }
+  },
+  "mean_gain_over_style": 0.21899627143922448,
+  "strength": 0.2
+ },
+ "C3": {
+  "members": {
+   "lr": {
+    "logloss": 2.3599219803846667,
+    "bacc18": 0.22675863783246333,
+    "bacc_glm3": 0.672636746792645
+   },
+   "lda": {
+    "logloss": 2.439025975730055,
+    "bacc18": 0.23045737012179965,
+    "bacc_glm3": 0.7387467000138948
+   },
+   "lgb": {
+    "logloss": 2.3531995585000907,
+    "bacc18": 0.23637832463335823,
+    "bacc_glm3": 0.7208309017646242
+   },
+   "svc": {
+    "logloss": 2.2858402490554584,
+    "bacc18": 0.24083768332090483,
+    "bacc_glm3": 0.6381936918160345
+   }
+  },
+  "hand": {
+   "weights": [
+    0.28,
+    0.14,
+    0.34,
+    0.24
+   ],
+   "logloss": 2.265382549142419,
+   "bacc18": 0.2441784737757892,
+   "bacc_glm3": 0.7002760409429856
+  },
+  "fitted_nested": {
+   "logloss": 2.256639957599428,
+   "bacc18": 0.24639821029082773,
+   "bacc_glm3": 0.6941651614098466
+  },
+  "fitted_weights": {
+   "lr": 0.0,
+   "lda": 0.2584,
+   "lgb": 0.2391,
+   "svc": 0.5026
+  },
+  "adopted": true
+ }
+}
